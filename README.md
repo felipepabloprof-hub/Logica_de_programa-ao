@@ -1,2 +1,23 @@
 # Logica_de_programa-ao
-Conteúdo - Curso de Lógica de Programação
+Conteúdo - Curso de Lógica de Programação 
+IJCPM RIOMAR KENNEDY
+
+# COMANDOS INICIAIS DO GIT
+
+## CLONAR
+git clone
+<!-- para colar o caminho do repositório
+ utilize [SHIFT] + [INSERT] -->
+
+## PRIMEIRA CONEXÃO DO USUÁRIO DO REPOSITÓRIO
+git config --global user.email "felipepabloprof"
+git config --global user.name "felipepabloprof-hub"
+ 
+ <!-- É importante estar conectado no github para 
+ o sistema permitir atualização. -->
+
+ ## ROTINA PARA ATUALIZAR O REPOSITÓRIO
+ git add .
+ git commit -m "nome da atualização"
+ git push
+ 
