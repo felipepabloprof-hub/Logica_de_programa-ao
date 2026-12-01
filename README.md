@@ -10,7 +10,7 @@ git clone
  utilize [SHIFT] + [INSERT] -->
 
 ## PRIMEIRA CONEXÃO DO USUÁRIO DO REPOSITÓRIO
-git config --global user.email "felipepabloprof"
+git config --global user.email "felipepabloprof@gmail.com"
 git config --global user.name "felipepabloprof-hub"
  
  <!-- É importante estar conectado no github para 
@@ -20,4 +20,3 @@ git config --global user.name "felipepabloprof-hub"
  git add .
  git commit -m "nome da atualização"
  git push
- 
