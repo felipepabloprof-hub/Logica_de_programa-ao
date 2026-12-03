@@ -20,3 +20,22 @@ git config --global user.name "felipepabloprof-hub"
  git add .
  git commit -m "nome da atualização"
  git push
+
+## ROTINA PARA ATUALIZAR LOCAL (DOWNLOAD)
+git pull origin main
+
+o main é o branch principal do repositório
+
+## USO DO BRANCH
+git branch
+<!-- listar as branch(ramos da árvore principal) -->
+
+git switch -c nomenovabranch
+<!-- criar nova branch -->
+
+git switch nomedabranch
+<!-- para mudar de branch -->
+
+git push -u origin nomedabranch
+<!-- sempre na primeira vez, depois
+ só use o git push -->
