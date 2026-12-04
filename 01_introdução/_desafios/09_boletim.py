@@ -1,0 +1,5 @@
+print("¨¨"*10)
+print("BOLETIM ESCOLAR\n")
+print("Stefany Lima")
+print("Português - 10\nMatemática - 10\nHistória - 10")
+("¨¨"*10)

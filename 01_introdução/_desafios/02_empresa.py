@@ -1,0 +1,5 @@
+print("¨"*25)
+print("Metrofor")
+print("Segmento de atuação: Contador")
+print("Cidade: Fortaleza - CE\nTelefone: 85 4002-8922")
+print("¨"*25)

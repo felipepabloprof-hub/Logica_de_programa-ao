@@ -1,3 +1,3 @@
-("Empresa: IJCPM")
-("Setor: Recepção")
-("Horário: 08h às 18h")
+print("Empresa: IJCPM")
+print("Setor: Recepção")
+print("Horário: 08h às 18h")
