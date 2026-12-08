@@ -1,0 +1,6 @@
+print("OLÁ MUNDO!")
+print("Aqui é o Pablo")
+print("Estou no curso de lógica de Programação")
+print("="*40)
+print("SENAC/IJCPM")
+print("="*40)

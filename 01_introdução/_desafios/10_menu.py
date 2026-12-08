@@ -1,0 +1,12 @@
+print("¨¨"*10)
+print("GERENCIAMENTO DE ESTOQUE")
+
+print("1 - Cadastrar produto")
+print("2 - Listar produtos")
+print("3 - Pesquisar produto")
+print("4 - Alterar produto")
+print("5 - Entrada de estoque")
+print("6 - Saída de estoque")
+print("7 - Relatórios")
+print("0 - Sair")
+print("¨¨"*10)
