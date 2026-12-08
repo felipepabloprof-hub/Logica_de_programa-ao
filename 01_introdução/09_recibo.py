@@ -1,0 +1,5 @@
+print("NÚMERO DE PESSOAS INDICADAS")
+print("Categoria: Melhor banda de rock")
+print("Quantidade de integrantes por banda: 5")
+print("Quantidade de bandas: 10")
+print("Total de indicados:", 10*5)

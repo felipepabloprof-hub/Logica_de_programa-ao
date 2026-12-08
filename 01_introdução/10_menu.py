@@ -1,0 +1,6 @@
+print("=" * 25)
+print("SISTEMA DE COMPRA")
+print("1 - Cadastrar produtoS")
+print("2 - Listar produtos")
+print("0 - Sair")
+print("=" * 25)
