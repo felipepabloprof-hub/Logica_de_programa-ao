@@ -23,3 +23,14 @@ while True:
     elif opcao == "2":
         nome = input("Nome:")
         preco = float(input("Preço: ").replace(".",","))
+        quantidade = int(input("Quantidade: "))
+        codigo = len(estoque) + 1
+        estoque.append([codigo,nome,preco,quantidade])
+        print("Produto adicionado!")
+
+    elif opcao =="3":
+        print("Até logo!")
+        break
+
+    else:
+        print("Opção inválida")
